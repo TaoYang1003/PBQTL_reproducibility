@@ -1,0 +1,38 @@
+# Large data and analysis outputs
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.vcf
+*.vcf.gz
+*.bcf
+*.bed
+*.bim
+*.fam
+*.raw
+*.gz
+*.zip
+*.tar
+*.tar.gz
+*.rds
+*.RData
+*.sqlite
+*.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.out
+*.err
+__pycache__/
+.DS_Store
+
+# Local configuration
+config.local.*
+*.env
+
